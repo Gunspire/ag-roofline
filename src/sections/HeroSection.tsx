@@ -50,23 +50,23 @@ export function HeroSection() {
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-8 items-center">
           <div className="lg:col-span-8">
-            <div className="inline-flex items-center gap-2 bg-blue-600/20 border border-blue-500/30 rounded-full px-4 py-1.5 mb-6 backdrop-blur-sm">
-              <BadgeCheck className="w-4 h-4 text-blue-400" />
-              <span className="text-blue-100 text-sm font-medium">Top Rated UK Roofing Company</span>
+            <div className="inline-flex items-center gap-2 bg-[color:var(--ag-blue)]/20 border border-[color:var(--ag-blue)]/30 rounded-full px-4 py-1.5 mb-6 backdrop-blur-sm">
+              <BadgeCheck className="w-4 h-4 text-[color:var(--ag-blue)]/90" />
+              <span className="text-slate-100 text-sm font-medium">Trusted roofing team • Fast quotes</span>
             </div>
 
             <h1 className="text-3xl lg:text-5xl font-bold text-white leading-tight mb-6">
-              Premium roofing in <span className="text-blue-500">London</span>. Fast quotes, tidy installs,
-              guaranteed work.
+              Roofing done right by <span className="text-[var(--ag-red)]">AG Roof Line</span>. Tidy installs,
+              clear pricing, guaranteed work.
             </h1>
 
             <p className="text-lg text-slate-300 mb-8 leading-relaxed max-w-xl">
-              From emergency repairs to complete roof replacements, we deliver premium roofing
-              solutions across the UK. 25-year warranty on new installations.
+              From emergency repairs to complete roof replacements, we deliver quality workmanship and
+              clear communication — start to finish.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 mb-10">
-              <Button size="lg" as="a" href="#contact">
+              <Button size="lg" as="a" href="#contact" variant="brand">
                 Get a Free Quote
               </Button>
               <Button
@@ -86,7 +86,7 @@ export function HeroSection() {
                   {"Best roofer I’ve ever used. Quick, clean and professional."}
                 </p>
                 <div className="flex items-center gap-2">
-                  <div className="w-6 h-6 bg-blue-500 rounded-full flex items-center justify-center text-xs font-bold text-white">
+                  <div className="w-6 h-6 bg-[var(--ag-blue)] rounded-full flex items-center justify-center text-xs font-bold text-white">
                     J
                   </div>
                   <span className="text-slate-400 text-xs font-bold">James D.</span>
@@ -139,7 +139,7 @@ export function HeroSection() {
                       <input
                         type="text"
                         required
-                        className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all"
+                        className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all"
                         placeholder="John Doe"
                       />
                     </div>
@@ -148,7 +148,7 @@ export function HeroSection() {
                       <input
                         type="text"
                         required
-                        className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all"
+                        className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all"
                         placeholder="SW1A 1AA"
                       />
                     </div>
@@ -159,14 +159,14 @@ export function HeroSection() {
                     <input
                       type="tel"
                       required
-                      className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all"
+                      className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all"
                       placeholder="07700 900000"
                     />
                   </div>
 
                   <div className="space-y-1.5">
                     <label className="text-sm font-semibold text-slate-700">Service Needed</label>
-                    <select className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white">
+                    <select className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white">
                       <option>New Roof Installation</option>
                       <option>Roof Repairs</option>
                       <option>Flat Roofing (EPDM/Felt)</option>
@@ -180,12 +180,12 @@ export function HeroSection() {
                     <label className="text-sm font-semibold text-slate-700">Details</label>
                     <textarea
                       rows={3}
-                      className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all resize-none"
+                      className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all resize-none"
                       placeholder="Briefly describe the issue..."
                     ></textarea>
                   </div>
 
-                  <Button type="submit" className="w-full text-lg" disabled={formStatus === "submitting"}>
+                  <Button type="submit" className="w-full text-lg" variant="brand" disabled={formStatus === "submitting"}>
                     {formStatus === "submitting" ? "Sending..." : "Request a Free Quote"}
                   </Button>
 

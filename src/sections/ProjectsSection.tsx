@@ -54,17 +54,17 @@ export function ProjectsSection() {
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/95 via-slate-900/25 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-6">
                 <h4 className="text-white text-xl font-bold leading-snug">{project.title}</h4>
-                <p className="text-blue-200 font-semibold flex items-center gap-1 mt-1">
+                <p className="text-slate-100/85 font-semibold flex items-center gap-1 mt-1">
                   <MapPin className="w-4 h-4" /> {project.loc}
                 </p>
 
                 <div className="mt-4 grid grid-cols-2 gap-3 text-sm text-slate-200">
                   <div className="flex items-center gap-2">
-                    <CalendarDays className="w-4 h-4 text-blue-300" />
+                    <CalendarDays className="w-4 h-4 text-slate-100/70" />
                     <span className="font-medium">{project.date}</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <Clock className="w-4 h-4 text-blue-300" />
+                    <Clock className="w-4 h-4 text-slate-100/70" />
                     <span className="font-medium">{project.duration}</span>
                   </div>
                 </div>
@@ -87,7 +87,12 @@ export function ProjectsSection() {
         </div>
 
         <div className="text-center mt-12">
-          <Button variant="outline">View Full Portfolio</Button>
+          <Button
+            variant="outline"
+            className="border-[var(--ag-blue)] text-[var(--ag-blue)] hover:bg-[var(--ag-blue)]/10"
+          >
+            View Full Portfolio
+          </Button>
         </div>
       </div>
     </section>

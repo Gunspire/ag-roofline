@@ -42,8 +42,8 @@ export function LeadsToAppSection() {
         <div className="mt-6 rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-8 shadow-sm">
           <div className="flex items-center gap-3">
             <div className="flex items-center gap-3">
-              <div className="w-11 h-11 rounded-2xl bg-blue-600/10 border border-blue-200 flex items-center justify-center">
-                <Bell className="w-6 h-6 text-blue-700" />
+              <div className="w-11 h-11 rounded-2xl bg-[var(--ag-blue)]/10 border border-[var(--ag-blue)]/20 flex items-center justify-center">
+                <Bell className="w-6 h-6 text-[var(--ag-blue)]" />
               </div>
               <div>
                 <p className="text-sm font-extrabold text-slate-900">Agency app notification</p>
@@ -58,11 +58,11 @@ export function LeadsToAppSection() {
             <div className="flex items-start justify-between gap-4">
               <div>
                 <div className="flex items-center gap-2">
-                  <span className="inline-flex items-center gap-2 rounded-full bg-blue-50 border border-blue-200 px-3 py-1 text-xs font-extrabold text-blue-700">
+                  <span className="inline-flex items-center gap-2 rounded-full bg-[var(--ag-blue)]/10 border border-[var(--ag-blue)]/20 px-3 py-1 text-xs font-extrabold text-[var(--ag-blue)]">
                     <Bell className="w-4 h-4" />
                     New notification
                   </span>
-                  <span className="text-xs font-semibold text-slate-500">EliteGuard Agency App • {lead.receivedAt}</span>
+                  <span className="text-xs font-semibold text-slate-500">AG Roof Line App • {lead.receivedAt}</span>
                 </div>
                 <div className="mt-1 text-lg font-extrabold text-slate-900">{lead.name}</div>
                 <div className="mt-1 text-sm font-semibold text-slate-600">
@@ -80,10 +80,15 @@ export function LeadsToAppSection() {
             </div>
 
             <div className="mt-5 grid grid-cols-2 gap-3">
-              <Button as="a" href={`tel:${lead.phone.replaceAll(" ", "")}`} className="w-full">
+              <Button as="a" href={`tel:${lead.phone.replaceAll(" ", "")}`} className="w-full" variant="brand">
                 Call
               </Button>
-              <Button variant="outline" as="a" href="/quote" className="w-full">
+              <Button
+                variant="outline"
+                as="a"
+                href="/quote"
+                className="w-full border-[var(--ag-blue)] text-[var(--ag-blue)] hover:bg-[var(--ag-blue)]/10"
+              >
                 Quote
               </Button>
             </div>

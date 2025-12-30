@@ -49,7 +49,7 @@ export function GallerySection() {
                     key={t.id}
                     className={cn(
                       "group relative overflow-hidden rounded-2xl",
-                      "bg-slate-100 ring-1 ring-slate-200 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:ring-blue-200",
+                      "bg-slate-100 ring-1 ring-slate-200 transition-all duration-300 hover:-translate-y-0.5 hover:shadow-lg hover:ring-[color:var(--ag-blue)]/25",
                       t.cls
                     )}
                   >

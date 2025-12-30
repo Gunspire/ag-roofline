@@ -32,9 +32,9 @@ export function TrustStrip() {
           <div className="flex animate-scroll gap-16 items-center whitespace-nowrap">
             {[...items, ...items].map((item, i) => (
               <div key={i} className="flex items-center gap-3 group cursor-default">
-                <div className="w-12 h-12 rounded-full bg-blue-50 flex items-center justify-center group-hover:bg-blue-600 transition-colors duration-300">
+                <div className="w-12 h-12 rounded-full bg-[var(--ag-blue)]/10 flex items-center justify-center group-hover:bg-[var(--ag-blue)] transition-colors duration-300">
                   {"icon" in item ? (
-                    <item.icon className="w-6 h-6 text-blue-600 group-hover:text-white transition-colors duration-300" />
+                    <item.icon className="w-6 h-6 text-[var(--ag-blue)] group-hover:text-white transition-colors duration-300" />
                   ) : (
                     <img
                       src={item.imageSrc}

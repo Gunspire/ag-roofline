@@ -3,6 +3,9 @@
 :root {
   --background: #ffffff;
   --foreground: #0f172a;
+  --ag-blue: #0b4ea2;
+  --ag-blue-dark: #073b7b;
+  --ag-red: #e53935;
 }
 
 body {

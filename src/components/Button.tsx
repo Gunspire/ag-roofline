@@ -3,7 +3,7 @@ import React from "react";
 import { cn } from "../lib/cn";
 
 type ButtonBaseProps = {
-  variant?: "primary" | "secondary" | "outline" | "white";
+  variant?: "primary" | "secondary" | "outline" | "white" | "brand";
   size?: "sm" | "md" | "lg";
   className?: string;
 };
@@ -28,6 +28,8 @@ export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>(
       secondary: "bg-slate-900 text-white hover:bg-slate-800",
       outline: "border-2 border-blue-600 text-blue-600 hover:bg-blue-50",
       white: "bg-white text-blue-900 hover:bg-blue-50 shadow-md",
+      brand:
+        "bg-[var(--ag-red)] text-white hover:brightness-95 shadow-lg shadow-[color:rgba(229,57,53,0.22)]",
     };
     const sizes = {
       sm: "px-4 py-2 text-sm",

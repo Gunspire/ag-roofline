@@ -5,7 +5,7 @@ import { ArrowLeft } from "lucide-react";
 import { useRouter } from "next/navigation";
 
 import { Button } from "./Button";
-import { Logo } from "./Logo";
+import { HomeLogo } from "./HomeLogo";
 
 type LineItem = { label: string; qty?: string; amountPence: number };
 
@@ -21,7 +21,7 @@ type QuotePreviewPayload = {
   notes: string;
 };
 
-const STORAGE_KEY = "apex_quote_preview_v1";
+const STORAGE_KEY = "ag_roof_line_quote_preview_v1";
 
 export function QuotePreview() {
   const router = useRouter();
@@ -69,7 +69,7 @@ export function QuotePreview() {
           <button
             type="button"
             onClick={() => router.back()}
-            className="inline-flex items-center gap-2 text-slate-700 font-semibold hover:text-blue-600 transition-colors"
+            className="inline-flex items-center gap-2 text-slate-700 font-semibold hover:text-[var(--ag-blue)] transition-colors"
           >
             <ArrowLeft className="w-4 h-4" />
             Back
@@ -82,10 +82,10 @@ export function QuotePreview() {
         <div className="max-w-3xl mx-auto bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden">
           <div className="px-7 sm:px-10 py-8 border-b border-slate-200 flex items-start justify-between gap-6">
             <div className="flex items-center gap-3">
-              <Logo className="h-[66px] sm:h-[72px]" />
+              <HomeLogo className="h-[66px] sm:h-[72px]" />
               <div>
                 <div className="text-lg font-extrabold tracking-tight text-slate-900">
-                  EliteGuard Roofing
+                  AG Roof Line
                 </div>
                 <div className="text-xs font-semibold text-slate-500">
                   Quote preview (demo) • Created {quote.createdAt}

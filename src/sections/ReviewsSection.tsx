@@ -30,13 +30,13 @@ export function ReviewsSection() {
                   </div>
                   <p className="text-sm text-slate-600 mt-1">
                     <span className="font-semibold text-slate-900">120+ verified Google reviews</span>
-                    {" "}from homeowners across London & the Home Counties.
+                    {" "}from homeowners across the UK.
                   </p>
                 </div>
               </div>
 
               <div className="inline-flex items-center gap-2 rounded-full bg-white border border-slate-200 px-4 py-2 text-sm font-semibold text-slate-800 shadow-sm">
-                <BadgeCheck className="w-4 h-4 text-blue-600" />
+                <BadgeCheck className="w-4 h-4 text-[var(--ag-blue)]" />
                 Verified Google Reviews
               </div>
             </div>
@@ -46,21 +46,21 @@ export function ReviewsSection() {
         <div className="grid md:grid-cols-3 gap-8">
           {[
             {
-              text: "Apex Roofing were fantastic from start to finish. Gave a clear quote, turned up on time, and the new roof looks amazing. Left the garden spotless too.",
+              text: "AG Roof Line were fantastic from start to finish. Clear quote, turned up on time, and the new roof looks amazing. Left everything spotless.",
               author: "Sarah Jenkins",
-              location: "Stockport",
+              location: "Manchester",
               date: "2 weeks ago",
             },
             {
               text: "Had a bad leak during the storm. They came out within 2 hours and fixed it temporarily until they could come back for the full repair. Lifesavers.",
               author: "Mike Thompson",
-              location: "Altrincham",
+              location: "Birmingham",
               date: "1 month ago",
             },
             {
               text: "Competitive price for a full re-roof. The lads were polite, hardworking and respectful of our property. Would highly recommend to anyone.",
               author: "David Clarke",
-              location: "Didsbury",
+              location: "Leeds",
               date: "2 months ago",
             },
           ].map((review, i) => (
@@ -70,13 +70,13 @@ export function ReviewsSection() {
             >
               <div className="flex items-start justify-between gap-4">
                 <div className="flex items-center gap-3">
-                  <div className="w-11 h-11 bg-blue-100 rounded-full flex items-center justify-center text-blue-700 font-bold">
+                  <div className="w-11 h-11 bg-[var(--ag-blue)]/15 rounded-full flex items-center justify-center text-[var(--ag-blue)] font-bold">
                     {review.author[0]}
                   </div>
                   <div>
                     <p className="text-slate-900 font-bold text-sm leading-tight">{review.author}</p>
                     <div className="flex items-center gap-2 mt-1">
-                      <BadgeCheck className="w-4 h-4 text-blue-600" />
+                      <BadgeCheck className="w-4 h-4 text-[var(--ag-blue)]" />
                       <span className="text-xs font-semibold text-slate-600">Verified Google review</span>
                     </div>
                   </div>

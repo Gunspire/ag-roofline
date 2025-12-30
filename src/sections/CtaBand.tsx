@@ -7,17 +7,17 @@ export function CtaBand() {
     <section className="relative overflow-hidden py-10 lg:py-12">
       <div className="absolute inset-0">
         <img src="/hero-2.png" alt="" aria-hidden="true" className="h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-blue-950/75" />
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-900/70 via-blue-900/60 to-blue-900/40" />
+        <div className="absolute inset-0 bg-[color:var(--ag-blue-dark)]/80" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[color:var(--ag-blue-dark)]/70 via-[color:var(--ag-blue)]/55 to-[color:var(--ag-blue-dark)]/40" />
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 className="text-2xl md:text-3xl font-bold text-white mb-4">Need a Roofer You Can Trust?</h2>
-        <p className="text-blue-100 text-base md:text-lg mb-6 max-w-2xl mx-auto">
+        <p className="text-slate-100/90 text-base md:text-lg mb-6 max-w-2xl mx-auto">
           {"Don't let a small leak turn into a big problem. Contact our expert team today for a free inspection."}
         </p>
         <div className="flex flex-col sm:flex-row gap-3 justify-center">
-          <Button variant="white" size="md" as="a" href="#contact">
+          <Button variant="brand" size="md" as="a" href="#contact">
             Get a Free Quote
           </Button>
           <Button
@@ -25,9 +25,9 @@ export function CtaBand() {
             size="md"
             className="border-white text-white hover:bg-white/10"
             as="a"
-            href="tel:08001234567"
+            href="tel:07388841807"
           >
-            Call 0800 123 4567
+            Call 07388 841807
           </Button>
         </div>
       </div>

@@ -32,13 +32,13 @@ type QuotePreviewPayload = {
   notes: string;
 };
 
-const QUOTE_PREVIEW_STORAGE_KEY = "apex_quote_preview_v1";
+const QUOTE_PREVIEW_STORAGE_KEY = "ag_roof_line_quote_preview_v1";
 
 const COMPANY = {
-  name: "Apex Roofing",
-  phoneDisplay: "0800 123 4567",
-  phoneRaw: "08001234567",
-  email: "quotes@apexroofing.co.uk",
+  name: "AG Roof Line",
+  phoneDisplay: "07388 841807",
+  phoneRaw: "07388841807",
+  email: "agroofline7@gmail.com",
 };
 
 /**
@@ -217,7 +217,7 @@ export function InvoiceQuoteSection() {
         <div className="mt-6 rounded-3xl border border-slate-200 bg-white shadow-sm overflow-hidden">
           <div className="p-6 sm:p-8">
             <div className="flex items-center gap-3 text-slate-600 mb-7">
-              <ShieldCheck className="w-5 h-5 text-blue-600" />
+              <ShieldCheck className="w-5 h-5 text-[var(--ag-blue)]" />
               <span className="text-base font-semibold">
                 No prices shown • Subject to survey and access
               </span>
@@ -232,7 +232,7 @@ export function InvoiceQuoteSection() {
                   <select
                     value={roofType}
                     onChange={(e) => setRoofType(e.target.value as RoofType)}
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white text-base"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white text-base"
                   >
                     {(Object.keys(ROOF_TYPE_LABEL) as RoofType[]).map((k) => (
                       <option key={k} value={k}>
@@ -247,7 +247,7 @@ export function InvoiceQuoteSection() {
                   <select
                     value={service}
                     onChange={(e) => setService(e.target.value as ServiceType)}
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white text-base"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white text-base"
                   >
                     {(Object.keys(SERVICE_LABEL) as ServiceType[]).map((k) => (
                       <option key={k} value={k}>
@@ -279,7 +279,7 @@ export function InvoiceQuoteSection() {
                       max={500}
                       value={areaSqm}
                       onChange={(e) => setAreaSqm(Number(e.target.value))}
-                      className="mt-2 w-full accent-blue-600"
+                      className="mt-2 w-full accent-[var(--ag-blue)]"
                     />
                   </div>
                 </div>
@@ -300,7 +300,7 @@ export function InvoiceQuoteSection() {
                       className={cn(
                         "rounded-full border px-4 py-2 text-sm font-semibold transition-colors",
                         addons[k]
-                          ? "border-blue-200 bg-blue-50 text-blue-800"
+                          ? "border-[var(--ag-blue)]/20 bg-[var(--ag-blue)]/10 text-[var(--ag-blue-dark)]"
                           : "border-slate-200 bg-white text-slate-700 hover:bg-slate-50"
                       )}
                     >
@@ -316,7 +316,7 @@ export function InvoiceQuoteSection() {
                   value={notes}
                   onChange={(e) => setNotes(e.target.value)}
                   rows={3}
-                  className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white resize-none text-base"
+                  className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white resize-none text-base"
                   placeholder="Anything we should know (access, leak location, etc.)"
                 />
               </div>
@@ -331,7 +331,7 @@ export function InvoiceQuoteSection() {
                   <input
                     value={postcode}
                     onChange={(e) => setPostcode(e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white text-base"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white text-base"
                     placeholder="e.g., SW1A 1AA"
                   />
                 </div>
@@ -340,7 +340,7 @@ export function InvoiceQuoteSection() {
                   <input
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white text-base"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white text-base"
                     placeholder="e.g., 07700 900000"
                   />
                 </div>
@@ -350,7 +350,7 @@ export function InvoiceQuoteSection() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     type="email"
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white text-base"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white text-base"
                     placeholder="you@example.co.uk"
                   />
                 </div>
@@ -359,7 +359,7 @@ export function InvoiceQuoteSection() {
                   <input
                     value={name}
                     onChange={(e) => setName(e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white text-base"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white text-base"
                     placeholder="Full name"
                   />
                 </div>
@@ -402,6 +402,7 @@ export function InvoiceQuoteSection() {
                       router.push("/quote-preview");
                     }}
                     size="lg"
+                    variant="brand"
                     className="w-full lg:w-auto gap-2"
                   >
                     <FileDown className="w-4 h-4" />
@@ -416,10 +417,22 @@ export function InvoiceQuoteSection() {
               </div>
 
               <div className="mt-6 flex flex-col sm:flex-row gap-3">
-                <Button size="lg" variant="outline" as="a" href={`tel:${COMPANY.phoneRaw}`} className="w-full">
+                <Button
+                  size="lg"
+                  variant="outline"
+                  as="a"
+                  href={`tel:${COMPANY.phoneRaw}`}
+                  className="w-full border-[var(--ag-blue)] text-[var(--ag-blue)] hover:bg-[var(--ag-blue)]/10"
+                >
                   Call {COMPANY.phoneDisplay}
                 </Button>
-                <Button size="lg" variant="white" as="a" href={`mailto:${COMPANY.email}`} className="w-full">
+                <Button
+                  size="lg"
+                  variant="outline"
+                  as="a"
+                  href={`mailto:${COMPANY.email}`}
+                  className="w-full border-[var(--ag-blue)] text-[var(--ag-blue)] hover:bg-[var(--ag-blue)]/10 bg-white"
+                >
                   Email {COMPANY.email}
                 </Button>
               </div>

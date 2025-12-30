@@ -3,19 +3,19 @@ import React from "react";
 
 import { ReviewGate } from "../../components/ReviewGate";
 import { UpsidesBox } from "../../components/UpsidesBox";
-import { Footer } from "../../sections/Footer";
-import { Header } from "../../sections/Header";
+import { AgFooter } from "../../sections/brand/AgFooter";
+import { AgHeader } from "../../sections/brand/AgHeader";
 
 export const metadata: Metadata = {
-  title: "Leave a Review | Apex Roofing",
+  title: "Leave a Review | AG Roof Line",
   description:
-    "Quick review page for Apex Roofing. Select a star rating and, if you’re happy, you’ll be sent to Google to leave a public review.",
+    "Quick review page for AG Roof Line. Select a star rating and, if you’re happy, you’ll be sent to Google to leave a public review.",
 };
 
 export default function ReviewPage() {
   return (
     <div className="min-h-screen bg-slate-50 font-sans">
-      <Header />
+      <AgHeader />
       <main className="py-14 sm:py-20">
         <ReviewGate />
 
@@ -51,7 +51,7 @@ export default function ReviewPage() {
           </div>
         </section>
       </main>
-      <Footer />
+      <AgFooter />
     </div>
   );
 }

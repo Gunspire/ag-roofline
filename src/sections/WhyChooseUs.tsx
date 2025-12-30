@@ -17,7 +17,7 @@ export function WhyChooseUs() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-12 gap-10 items-start">
           <div className="lg:col-span-7">
-            <SectionHeading subtitle="Why Apex Roofing" className="mb-8">
+            <SectionHeading subtitle="Why AG Roof Line" className="mb-8">
               Built on Trust & Quality
             </SectionHeading>
 
@@ -36,8 +36,8 @@ export function WhyChooseUs() {
                   key={s.label}
                   className="rounded-2xl border border-slate-200 bg-white px-4 py-3 shadow-sm flex items-center gap-3"
                 >
-                  <div className="w-10 h-10 rounded-xl bg-blue-50 border border-blue-100 flex items-center justify-center shrink-0">
-                    <s.icon className="w-5 h-5 text-blue-600" />
+                  <div className="w-10 h-10 rounded-xl bg-[var(--ag-blue)]/10 border border-[var(--ag-blue)]/15 flex items-center justify-center shrink-0">
+                    <s.icon className="w-5 h-5 text-[var(--ag-blue)]" />
                   </div>
                   <div className="min-w-0">
                     <p className="text-xl font-extrabold text-slate-900 leading-none">{s.value}</p>
@@ -50,8 +50,8 @@ export function WhyChooseUs() {
             <div className="mt-8 grid sm:grid-cols-2 gap-4">
               <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 shadow-sm">
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center">
-                    <ShieldCheck className="w-5 h-5 text-blue-600" />
+                  <div className="w-10 h-10 rounded-xl bg-[var(--ag-blue)]/15 flex items-center justify-center">
+                    <ShieldCheck className="w-5 h-5 text-[var(--ag-blue)]" />
                   </div>
                   <div>
                     <p className="font-bold text-slate-900">Fully insured & accountable</p>
@@ -64,8 +64,8 @@ export function WhyChooseUs() {
 
               <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 shadow-sm">
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center">
-                    <BadgeCheck className="w-5 h-5 text-blue-600" />
+                  <div className="w-10 h-10 rounded-xl bg-[var(--ag-blue)]/15 flex items-center justify-center">
+                    <BadgeCheck className="w-5 h-5 text-[var(--ag-blue)]" />
                   </div>
                   <div>
                     <p className="font-bold text-slate-900">Written guarantees</p>
@@ -78,8 +78,8 @@ export function WhyChooseUs() {
 
               <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 shadow-sm">
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center">
-                    <CheckCircle2 className="w-5 h-5 text-blue-600" />
+                  <div className="w-10 h-10 rounded-xl bg-[var(--ag-blue)]/15 flex items-center justify-center">
+                    <CheckCircle2 className="w-5 h-5 text-[var(--ag-blue)]" />
                   </div>
                   <div>
                     <p className="font-bold text-slate-900">No surprises</p>
@@ -92,8 +92,8 @@ export function WhyChooseUs() {
 
               <div className="rounded-2xl border border-slate-200 bg-slate-50 p-5 shadow-sm">
                 <div className="flex items-start gap-3">
-                  <div className="w-10 h-10 rounded-xl bg-blue-100 flex items-center justify-center">
-                    <Clock className="w-5 h-5 text-blue-600" />
+                  <div className="w-10 h-10 rounded-xl bg-[var(--ag-blue)]/15 flex items-center justify-center">
+                    <Clock className="w-5 h-5 text-[var(--ag-blue)]" />
                   </div>
                   <div>
                     <p className="font-bold text-slate-900">Respect for your property</p>
@@ -112,7 +112,7 @@ export function WhyChooseUs() {
               <div className="aspect-[4/5] relative">
                 <img
                   src="/why-apex-roofing.png"
-                  alt="Apex Roofing office building with branded vans"
+                  alt="AG Roof Line team and vehicles"
                   className="absolute inset-0 h-full w-full object-cover"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/35 via-slate-900/10 to-transparent" />

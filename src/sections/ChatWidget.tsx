@@ -22,12 +22,12 @@ export function ChatWidget() {
       <div className="relative">
         {chatOpen && (
           <div className="w-[340px] max-w-[calc(100vw-2.5rem)] rounded-3xl overflow-hidden border border-slate-200 shadow-2xl bg-white">
-            <div className="bg-gradient-to-r from-blue-700 via-blue-600 to-blue-700 px-5 py-4 text-white">
+            <div className="bg-gradient-to-r from-[color:var(--ag-blue-dark)] via-[color:var(--ag-blue)] to-[color:var(--ag-blue-dark)] px-5 py-4 text-white">
               <div className="flex items-start justify-between gap-3">
                 <div>
-                  <p className="text-sm font-semibold text-blue-100">Apex Roofing Live Help</p>
+                  <p className="text-sm font-semibold text-slate-100/90">AG Roof Line • Live Help</p>
                   <p className="text-lg font-bold leading-tight">How can we help?</p>
-                  <p className="text-xs text-blue-100/90 mt-1">Typical reply within 1 hour (Mon–Fri)</p>
+                  <p className="text-xs text-slate-100/80 mt-1">Typical reply within 1 hour (Mon–Fri)</p>
                 </div>
                 <button
                   type="button"
@@ -51,7 +51,7 @@ export function ChatWidget() {
                     Thanks — we’ll get back to you shortly. If it’s urgent, please call us now.
                   </p>
                   <div className="mt-5 flex gap-3 justify-center">
-                    <Button variant="outline" as="a" href="tel:08001234567" className="text-sm">
+                    <Button variant="outline" as="a" href="tel:07388841807" className="text-sm">
                       <Phone className="w-4 h-4 mr-2" /> Call
                     </Button>
                     <Button variant="outline" className="text-sm" onClick={() => setChatStatus("idle")}>
@@ -82,7 +82,7 @@ export function ChatWidget() {
                         <input
                           required
                           type="text"
-                          className="w-full px-3 py-2 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition text-sm"
+                          className="w-full px-3 py-2 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition text-sm"
                           placeholder="Your name"
                         />
                       </div>
@@ -91,7 +91,7 @@ export function ChatWidget() {
                         <input
                           required
                           type="text"
-                          className="w-full px-3 py-2 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition text-sm"
+                          className="w-full px-3 py-2 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition text-sm"
                           placeholder="SW1A 1AA"
                         />
                       </div>
@@ -102,7 +102,7 @@ export function ChatWidget() {
                       <input
                         required
                         type="tel"
-                        className="w-full px-3 py-2 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition text-sm"
+                        className="w-full px-3 py-2 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition text-sm"
                         placeholder="07700 900000"
                       />
                     </div>
@@ -112,7 +112,7 @@ export function ChatWidget() {
                       <textarea
                         required
                         rows={3}
-                        className="w-full px-3 py-2 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition text-sm resize-none"
+                        className="w-full px-3 py-2 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition text-sm resize-none"
                         placeholder="Tell us what’s going on (and how urgent it is)."
                       />
                     </div>
@@ -120,20 +120,20 @@ export function ChatWidget() {
                     <div className="flex items-center justify-between gap-3 pt-1">
                       <div className="flex items-center gap-3 text-xs text-slate-500">
                         <a
-                          href="mailto:quotes@apexroofing.co.uk"
+                          href="mailto:agroofline7@gmail.com"
                           className="inline-flex items-center gap-1 hover:text-slate-700"
                         >
                           <Mail className="w-3.5 h-3.5" /> Email
                         </a>
                         <a
-                          href="tel:08001234567"
+                          href="tel:07388841807"
                           className="inline-flex items-center gap-1 hover:text-slate-700"
                         >
                           <Phone className="w-3.5 h-3.5" /> Call
                         </a>
                       </div>
 
-                      <Button type="submit" disabled={chatStatus === "submitting"} className="text-sm">
+                      <Button type="submit" variant="brand" disabled={chatStatus === "submitting"} className="text-sm">
                         {chatStatus === "submitting" ? (
                           "Sending..."
                         ) : (
@@ -157,7 +157,7 @@ export function ChatWidget() {
           <button
             type="button"
             onClick={() => setChatOpen(true)}
-            className="rounded-full shadow-2xl bg-blue-600 hover:bg-blue-700 transition text-white px-4 py-3 flex items-center gap-2"
+            className="rounded-full shadow-2xl bg-[var(--ag-red)] hover:brightness-95 transition text-white px-4 py-3 flex items-center gap-2"
             aria-label="Open chat"
           >
             <MessageCircle className="w-5 h-5" />

@@ -41,8 +41,8 @@ export function BeforeAfterSection() {
             </ul>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 mb-8">
               <div className="bg-white rounded-xl border border-slate-200 px-4 py-3 shadow-sm flex items-center gap-3">
-                <div className="w-9 h-9 rounded-full bg-blue-50 flex items-center justify-center">
-                  <MapPin className="w-5 h-5 text-blue-600" />
+                <div className="w-9 h-9 rounded-full bg-[var(--ag-blue)]/10 flex items-center justify-center">
+                  <MapPin className="w-5 h-5 text-[var(--ag-blue)]" />
                 </div>
                 <div>
                   <p className="text-xs text-slate-500 font-medium">Location</p>
@@ -50,8 +50,8 @@ export function BeforeAfterSection() {
                 </div>
               </div>
               <div className="bg-white rounded-xl border border-slate-200 px-4 py-3 shadow-sm flex items-center gap-3">
-                <div className="w-9 h-9 rounded-full bg-blue-50 flex items-center justify-center">
-                  <Clock className="w-5 h-5 text-blue-600" />
+                <div className="w-9 h-9 rounded-full bg-[var(--ag-blue)]/10 flex items-center justify-center">
+                  <Clock className="w-5 h-5 text-[var(--ag-blue)]" />
                 </div>
                 <div>
                   <p className="text-xs text-slate-500 font-medium">Turnaround</p>
@@ -61,11 +61,16 @@ export function BeforeAfterSection() {
             </div>
 
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
-              <Button as="a" href="#contact">
+              <Button as="a" href="#contact" variant="brand">
                 Get a Free Quote
               </Button>
-              <Button variant="outline" as="a" href="tel:08001234567">
-                Call 0800 123 4567
+              <Button
+                variant="outline"
+                as="a"
+                href="tel:07388841807"
+                className="border-[var(--ag-blue)] text-[var(--ag-blue)] hover:bg-[var(--ag-blue)]/10"
+              >
+                Call 07388 841807
               </Button>
             </div>
           </div>
@@ -86,12 +91,12 @@ export function BeforeAfterSection() {
                 <span className="text-xs font-semibold text-slate-500">Completed last week</span>
               </div>
               <p className="text-slate-700 leading-relaxed italic">
-                “We rang after noticing water marks in the loft. Apex came out the same day, made
+                “We rang after noticing water marks in the loft. AG Roof Line came out the same day, made
                 it safe, and had the roof fully repaired within 48 hours. Clean, polite, and the
                 finish is spot on.”
               </p>
               <div className="flex items-center gap-3 mt-5">
-                <div className="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center text-blue-700 font-bold">
+                <div className="w-10 h-10 bg-[var(--ag-blue)]/15 rounded-full flex items-center justify-center text-[var(--ag-blue)] font-bold">
                   H
                 </div>
                 <div>

@@ -26,7 +26,7 @@ export function SeoContentSection() {
               <ul className="mt-4 space-y-3 text-sm text-slate-700">
                 <li className="flex gap-3">
                   <span className="mt-0.5">
-                    <Search className="w-5 h-5 text-blue-700" />
+                    <Search className="w-5 h-5 text-[var(--ag-blue)]" />
                   </span>
                   <span>
                     <span className="font-extrabold text-slate-900">Target the right searches:</span>{" "}
@@ -35,7 +35,7 @@ export function SeoContentSection() {
                 </li>
                 <li className="flex gap-3">
                   <span className="mt-0.5">
-                    <FileText className="w-5 h-5 text-blue-700" />
+                    <FileText className="w-5 h-5 text-[var(--ag-blue)]" />
                   </span>
                   <span>
                     <span className="font-extrabold text-slate-900">Write service pages that convert:</span>{" "}
@@ -44,7 +44,7 @@ export function SeoContentSection() {
                 </li>
                 <li className="flex gap-3">
                   <span className="mt-0.5">
-                    <MapPin className="w-5 h-5 text-blue-700" />
+                    <MapPin className="w-5 h-5 text-[var(--ag-blue)]" />
                   </span>
                   <span>
                     <span className="font-extrabold text-slate-900">Explain locations properly:</span>{" "}
@@ -53,7 +53,7 @@ export function SeoContentSection() {
                 </li>
                 <li className="flex gap-3">
                   <span className="mt-0.5">
-                    <Sparkles className="w-5 h-5 text-blue-700" />
+                    <Sparkles className="w-5 h-5 text-[var(--ag-blue)]" />
                   </span>
                   <span>
                     <span className="font-extrabold text-slate-900">Keep it fresh:</span> we can add new

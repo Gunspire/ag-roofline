@@ -26,8 +26,8 @@ function buildSms(opts: {
 }
 
 export function MissedCallTextBackSection() {
-  const [businessName, setBusinessName] = React.useState("EliteGuard Roofing");
-  const [callbackNumber, setCallbackNumber] = React.useState("0800 123 4567");
+  const [businessName, setBusinessName] = React.useState("AG Roof Line");
+  const [callbackNumber, setCallbackNumber] = React.useState("07388 841807");
   const [timeframe, setTimeframe] = React.useState("30 minutes");
   const [includeQuoteLink, setIncludeQuoteLink] = React.useState(true);
 
@@ -91,7 +91,7 @@ export function MissedCallTextBackSection() {
                   <input
                     value={businessName}
                     onChange={(e) => setBusinessName(e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white"
                   />
                 </div>
 
@@ -100,7 +100,7 @@ export function MissedCallTextBackSection() {
                   <input
                     value={callbackNumber}
                     onChange={(e) => setCallbackNumber(e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white"
                   />
                 </div>
 
@@ -109,7 +109,7 @@ export function MissedCallTextBackSection() {
                   <select
                     value={timeframe}
                     onChange={(e) => setTimeframe(e.target.value)}
-                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white"
+                    className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white"
                   >
                     <option>15 minutes</option>
                     <option>30 minutes</option>
@@ -124,7 +124,7 @@ export function MissedCallTextBackSection() {
                     type="checkbox"
                     checked={includeQuoteLink}
                     onChange={() => setIncludeQuoteLink((v) => !v)}
-                    className="mt-1 accent-blue-600"
+                    className="mt-1 accent-[var(--ag-blue)]"
                   />
                   <span>
                     <span className="block text-sm font-bold text-slate-900">Include quote link</span>
@@ -135,11 +135,16 @@ export function MissedCallTextBackSection() {
                 </label>
 
                 <div className="flex flex-col sm:flex-row gap-3">
-                  <Button onClick={copy} className="gap-2">
+                  <Button onClick={copy} className="gap-2" variant="brand">
                     {copied ? <Check className="w-4 h-4" /> : <Copy className="w-4 h-4" />}
                     {copied ? "Copied" : "Copy SMS"}
                   </Button>
-                  <Button variant="outline" as="a" href="/quote">
+                  <Button
+                    variant="outline"
+                    as="a"
+                    href="/quote"
+                    className="border-[var(--ag-blue)] text-[var(--ag-blue)] hover:bg-[var(--ag-blue)]/10"
+                  >
                     Open Quote Builder
                   </Button>
                 </div>
@@ -150,8 +155,8 @@ export function MissedCallTextBackSection() {
           <div className="lg:col-span-7">
             <div className="rounded-3xl border border-slate-200 bg-slate-50 p-6 sm:p-8 shadow-sm">
               <div className="flex items-center gap-3">
-                <div className="w-11 h-11 rounded-2xl bg-blue-600/10 border border-blue-200 flex items-center justify-center">
-                  <MessageSquareText className="w-6 h-6 text-blue-700" />
+                <div className="w-11 h-11 rounded-2xl bg-[var(--ag-blue)]/10 border border-[var(--ag-blue)]/20 flex items-center justify-center">
+                  <MessageSquareText className="w-6 h-6 text-[var(--ag-blue)]" />
                 </div>
                 <div>
                   <p className="text-sm font-extrabold text-slate-900">SMS preview</p>
@@ -172,8 +177,8 @@ export function MissedCallTextBackSection() {
                 <UpsidesBox className="bg-slate-50">
                   <div className="rounded-2xl border border-slate-200 bg-white p-5">
                     <div className="flex items-center gap-3">
-                      <div className="w-10 h-10 rounded-2xl bg-blue-600/10 border border-blue-200 flex items-center justify-center">
-                        <TrendingUp className="w-5 h-5 text-blue-700" />
+                      <div className="w-10 h-10 rounded-2xl bg-[var(--ag-blue)]/10 border border-[var(--ag-blue)]/20 flex items-center justify-center">
+                        <TrendingUp className="w-5 h-5 text-[var(--ag-blue)]" />
                       </div>
                       <div>
                         <p className="text-sm font-extrabold text-slate-900">By the numbers</p>
@@ -221,7 +226,7 @@ export function MissedCallTextBackSection() {
                           max={2000}
                           value={missedCallsPerMonth}
                           onChange={(e) => setMissedCallsPerMonth(Number(e.target.value))}
-                          className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white"
+                          className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white"
                         />
                       </div>
                       <div className="space-y-1.5">
@@ -234,7 +239,7 @@ export function MissedCallTextBackSection() {
                           max={100}
                           value={smsReplyRatePct}
                           onChange={(e) => setSmsReplyRatePct(Number(e.target.value))}
-                          className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white"
+                          className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white"
                         />
                       </div>
                       <div className="space-y-1.5">
@@ -247,7 +252,7 @@ export function MissedCallTextBackSection() {
                           max={100}
                           value={bookRateFromRepliesPct}
                           onChange={(e) => setBookRateFromRepliesPct(Number(e.target.value))}
-                          className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white"
+                          className="w-full px-4 py-3 rounded-xl border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white"
                         />
                       </div>
                     </div>

@@ -22,25 +22,25 @@ export function BottomCtaSection() {
     <section className="relative overflow-hidden py-16 lg:py-20">
       <div className="absolute inset-0">
         <img src="/hero-1.png" alt="" aria-hidden="true" className="h-full w-full object-cover" />
-        <div className="absolute inset-0 bg-blue-950/80" />
-        <div className="absolute inset-0 bg-gradient-to-r from-blue-900/70 via-blue-900/60 to-blue-900/40" />
+        <div className="absolute inset-0 bg-[color:var(--ag-blue-dark)]/85" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[color:var(--ag-blue-dark)]/75 via-[color:var(--ag-blue)]/60 to-[color:var(--ag-blue-dark)]/45" />
       </div>
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-12 gap-8 items-start">
           <div className="lg:col-span-5 text-white">
-            <p className="text-blue-200 font-semibold tracking-wider text-sm uppercase mb-3">Get in touch</p>
+            <p className="text-slate-100/80 font-semibold tracking-wider text-sm uppercase mb-3">Get in touch</p>
             <h2 className="text-3xl md:text-4xl font-extrabold leading-tight">
               Get a Free Quote — Fast Response, No Obligation
             </h2>
-            <p className="text-blue-100/90 mt-4 text-lg leading-relaxed">
+            <p className="text-slate-100/90 mt-4 text-lg leading-relaxed">
               Tell us what you need and we’ll come back with a clear, itemised quote. For leaks and
               storm damage, call our emergency line.
             </p>
 
             <div className="mt-8 grid sm:grid-cols-2 gap-4">
               <a
-                href="tel:08001234567"
+                href="tel:07388841807"
                 className="group rounded-2xl bg-white/10 border border-white/15 backdrop-blur px-5 py-4 hover:bg-white/15 transition"
               >
                 <div className="flex items-start gap-3">
@@ -49,14 +49,14 @@ export function BottomCtaSection() {
                   </div>
                   <div>
                     <p className="text-white font-bold leading-tight">Call now</p>
-                    <p className="text-blue-100/90 text-sm mt-1">0800 123 4567</p>
-                    <p className="text-blue-200 text-xs mt-1">24/7 emergency call-outs</p>
+                    <p className="text-slate-100/90 text-sm mt-1">07388 841807</p>
+                    <p className="text-slate-100/70 text-xs mt-1">24/7 emergency call-outs</p>
                   </div>
                 </div>
               </a>
 
               <a
-                href="https://wa.me/447700900000?text=Hi%20Apex%20Roofing%20%E2%80%94%20I%27d%20like%20a%20free%20quote%20please."
+                href="https://wa.me/447700900000?text=Hi%20AG%20Roof%20Line%20%E2%80%94%20I%27d%20like%20a%20free%20quote%20please."
                 target="_blank"
                 rel="noreferrer"
                 className="group rounded-2xl bg-white/10 border border-white/15 backdrop-blur px-5 py-4 hover:bg-white/15 transition"
@@ -67,14 +67,14 @@ export function BottomCtaSection() {
                   </div>
                   <div>
                     <p className="text-white font-bold leading-tight">WhatsApp</p>
-                    <p className="text-blue-100/90 text-sm mt-1">Quick photos & a rough estimate</p>
-                    <p className="text-blue-200 text-xs mt-1">Typical reply within 1–2 hours</p>
+                    <p className="text-slate-100/90 text-sm mt-1">Quick photos & a rough estimate</p>
+                    <p className="text-slate-100/70 text-xs mt-1">Typical reply within 1–2 hours</p>
                   </div>
                 </div>
               </a>
 
               <a
-                href="mailto:quotes@apexroofing.co.uk"
+                href="mailto:agroofline7@gmail.com"
                 className="group rounded-2xl bg-white/10 border border-white/15 backdrop-blur px-5 py-4 hover:bg-white/15 transition sm:col-span-2"
               >
                 <div className="flex items-start gap-3">
@@ -83,8 +83,8 @@ export function BottomCtaSection() {
                   </div>
                   <div>
                     <p className="text-white font-bold leading-tight">Email</p>
-                    <p className="text-blue-100/90 text-sm mt-1">quotes@apexroofing.co.uk</p>
-                    <p className="text-blue-200 text-xs mt-1">
+                    <p className="text-slate-100/90 text-sm mt-1">agroofline7@gmail.com</p>
+                    <p className="text-slate-100/70 text-xs mt-1">
                       Mon–Fri 8am–6pm • Weekend emergency support
                     </p>
                   </div>
@@ -92,8 +92,8 @@ export function BottomCtaSection() {
               </a>
             </div>
 
-            <div className="mt-8 flex items-center gap-3 text-blue-100/90">
-              <ShieldCheck className="w-5 h-5 text-blue-200" />
+            <div className="mt-8 flex items-center gap-3 text-slate-100/85">
+              <ShieldCheck className="w-5 h-5 text-slate-100/75" />
               <span className="text-sm">Fully insured • Written warranties • Clear, upfront pricing</span>
             </div>
           </div>
@@ -125,7 +125,7 @@ export function BottomCtaSection() {
                         <h3 className="text-2xl font-bold text-slate-900">Request a free quote</h3>
                         <p className="text-slate-600 mt-1">We’ll confirm availability for your postcode.</p>
                       </div>
-                      <div className="hidden sm:flex items-center gap-2 rounded-full bg-blue-50 border border-blue-100 px-3 py-1.5 text-xs font-semibold text-blue-700">
+                      <div className="hidden sm:flex items-center gap-2 rounded-full bg-[var(--ag-blue)]/10 border border-[var(--ag-blue)]/15 px-3 py-1.5 text-xs font-semibold text-[var(--ag-blue)]">
                         <Send className="w-4 h-4" />
                         2‑minute form
                       </div>
@@ -138,7 +138,7 @@ export function BottomCtaSection() {
                           <input
                             type="text"
                             required
-                            className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white"
+                            className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white"
                             placeholder="Full name"
                           />
                         </div>
@@ -147,7 +147,7 @@ export function BottomCtaSection() {
                           <input
                             type="text"
                             required
-                            className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white"
+                            className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white"
                             placeholder="e.g., SW1A 1AA"
                           />
                         </div>
@@ -159,7 +159,7 @@ export function BottomCtaSection() {
                           <input
                             type="tel"
                             required
-                            className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white"
+                            className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white"
                             placeholder="e.g., 07700 900000"
                           />
                         </div>
@@ -167,7 +167,7 @@ export function BottomCtaSection() {
                           <label className="text-sm font-semibold text-slate-700">Email (optional)</label>
                           <input
                             type="email"
-                            className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white"
+                            className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white"
                             placeholder="you@example.co.uk"
                           />
                         </div>
@@ -176,7 +176,7 @@ export function BottomCtaSection() {
                       <div className="grid sm:grid-cols-2 gap-4">
                         <div className="space-y-1.5">
                           <label className="text-sm font-semibold text-slate-700">Service</label>
-                          <select className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white">
+                          <select className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white">
                             <option>Roof Repairs</option>
                             <option>New Roof Installation</option>
                             <option>Flat Roofing (EPDM/GRP/Felt)</option>
@@ -187,7 +187,7 @@ export function BottomCtaSection() {
                         </div>
                         <div className="space-y-1.5">
                           <label className="text-sm font-semibold text-slate-700">Urgency</label>
-                          <select className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white">
+                          <select className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white">
                             <option>As soon as possible</option>
                             <option>Within 7 days</option>
                             <option>Within 30 days</option>
@@ -200,7 +200,7 @@ export function BottomCtaSection() {
                         <label className="text-sm font-semibold text-slate-700">Details</label>
                         <textarea
                           rows={4}
-                          className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all bg-white resize-none"
+                          className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all bg-white resize-none"
                           placeholder="Briefly describe the issue, and when it started. If it’s urgent, include the best time to call."
                         />
                       </div>
@@ -210,7 +210,7 @@ export function BottomCtaSection() {
                           By submitting, you agree we may contact you about your enquiry. We never sell
                           your data.
                         </p>
-                        <Button type="submit" disabled={footerFormStatus === "submitting"}>
+                        <Button type="submit" variant="brand" disabled={footerFormStatus === "submitting"}>
                           {footerFormStatus === "submitting" ? "Sending..." : "Send request"}
                         </Button>
                       </div>

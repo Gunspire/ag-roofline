@@ -6,12 +6,12 @@ import { Star } from "lucide-react";
 import { Button } from "./Button";
 import { cn } from "../lib/cn";
 
-const FEEDBACK_EMAIL = "quotes@apexroofing.co.uk";
-const PHONE_NUMBER_RAW = "08001234567";
-const PHONE_NUMBER_DISPLAY = "0800 123 4567";
+const FEEDBACK_EMAIL = "agroofline7@gmail.com";
+const PHONE_NUMBER_RAW = "07388841807";
+const PHONE_NUMBER_DISPLAY = "07388 841807";
 
 const DEFAULT_GOOGLE_REVIEW_URL =
-  "https://www.google.com/search?q=Apex%20Roofing%20Specialists%20Ltd%20reviews";
+  "https://www.google.com/search?q=AG%20Roof%20Line%20reviews";
 
 const GOOGLE_REVIEW_URL = process.env.NEXT_PUBLIC_GOOGLE_REVIEW_URL ?? DEFAULT_GOOGLE_REVIEW_URL;
 
@@ -89,7 +89,7 @@ export function ReviewGate() {
       <div className="rounded-3xl border border-slate-200 bg-white shadow-sm overflow-hidden">
         <div className="px-6 sm:px-10 py-10 sm:py-12">
           <div className="max-w-xl">
-            <p className="text-sm font-semibold text-blue-700">Apex Roofing</p>
+            <p className="text-sm font-semibold text-[var(--ag-blue)]">AG Roof Line</p>
             <h1 className="mt-2 text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
               How was your experience?
             </h1>
@@ -116,7 +116,7 @@ export function ReviewGate() {
                     onBlur={() => setHoverRating(null)}
                     onClick={() => onPickRating(v)}
                     className={cn(
-                      "p-2 rounded-xl transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-blue-500 focus-visible:ring-offset-2",
+                      "p-2 rounded-xl transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-[var(--ag-blue)] focus-visible:ring-offset-2",
                       "hover:bg-slate-50"
                     )}
                   >
@@ -141,10 +141,15 @@ export function ReviewGate() {
                   If you’re not redirected, use the button below.
                 </p>
                 <div className="mt-4 flex flex-col sm:flex-row gap-3">
-                  <Button as="a" href={GOOGLE_REVIEW_URL} target="_blank" rel="noreferrer">
+                  <Button as="a" href={GOOGLE_REVIEW_URL} target="_blank" rel="noreferrer" variant="brand">
                     Leave a Google review
                   </Button>
-                  <Button variant="outline" as="a" href={`tel:${PHONE_NUMBER_RAW}`}>
+                  <Button
+                    variant="outline"
+                    as="a"
+                    href={`tel:${PHONE_NUMBER_RAW}`}
+                    className="border-[var(--ag-blue)] text-[var(--ag-blue)] hover:bg-[var(--ag-blue)]/10"
+                  >
                     Call us instead
                   </Button>
                 </div>
@@ -165,7 +170,7 @@ export function ReviewGate() {
                       <input
                         value={name}
                         onChange={(e) => setName(e.target.value)}
-                        className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all"
+                        className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all"
                         placeholder="John Doe"
                       />
                     </div>
@@ -176,7 +181,7 @@ export function ReviewGate() {
                       <input
                         value={contact}
                         onChange={(e) => setContact(e.target.value)}
-                        className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all"
+                        className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all"
                         placeholder="07700 900000 or you@example.com"
                       />
                     </div>
@@ -189,19 +194,29 @@ export function ReviewGate() {
                       rows={5}
                       value={message}
                       onChange={(e) => setMessage(e.target.value)}
-                      className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all resize-none"
+                      className="w-full px-4 py-2.5 rounded-lg border border-slate-200 focus:border-[var(--ag-blue)] focus:ring-2 focus:ring-[var(--ag-blue)]/20 outline-none transition-all resize-none"
                       placeholder="Please share any details so we can fix this quickly…"
                     />
                   </div>
 
                   <div className="flex flex-col sm:flex-row gap-3">
-                    <Button type="submit" disabled={submitting}>
+                    <Button type="submit" disabled={submitting} variant="brand">
                       {submitting ? "Opening email…" : "Send feedback"}
                     </Button>
-                    <Button variant="outline" type="button" onClick={reset}>
+                    <Button
+                      variant="outline"
+                      type="button"
+                      onClick={reset}
+                      className="border-[var(--ag-blue)] text-[var(--ag-blue)] hover:bg-[var(--ag-blue)]/10"
+                    >
                       Start over
                     </Button>
-                    <Button variant="white" as="a" href={`tel:${PHONE_NUMBER_RAW}`}>
+                    <Button
+                      variant="outline"
+                      as="a"
+                      href={`tel:${PHONE_NUMBER_RAW}`}
+                      className="border-[var(--ag-blue)] text-[var(--ag-blue)] hover:bg-[var(--ag-blue)]/10 bg-white"
+                    >
                       Call {PHONE_NUMBER_DISPLAY}
                     </Button>
                   </div>
@@ -221,10 +236,15 @@ export function ReviewGate() {
                   We’ll review your feedback and follow up if you left contact details.
                 </p>
                 <div className="mt-4 flex flex-col sm:flex-row gap-3">
-                  <Button variant="outline" type="button" onClick={reset}>
+                  <Button
+                    variant="outline"
+                    type="button"
+                    onClick={reset}
+                    className="border-[var(--ag-blue)] text-[var(--ag-blue)] hover:bg-[var(--ag-blue)]/10"
+                  >
                     Leave another rating
                   </Button>
-                  <Button as="a" href={`tel:${PHONE_NUMBER_RAW}`}>
+                  <Button as="a" href={`tel:${PHONE_NUMBER_RAW}`} variant="brand">
                     Call {PHONE_NUMBER_DISPLAY}
                   </Button>
                 </div>
@@ -238,8 +258,8 @@ export function ReviewGate() {
             Prefer WhatsApp? Message us for a quick response.
           </p>
           <a
-            className="text-sm font-bold text-white hover:text-blue-300 transition-colors"
-            href="https://wa.me/447700900000?text=Hi%20Apex%20Roofing%20%E2%80%94%20I%27d%20like%20some%20help%20with%20my%20recent%20job."
+            className="text-sm font-bold text-white hover:text-[var(--ag-blue)] transition-colors"
+            href="https://wa.me/447700900000?text=Hi%20AG%20Roof%20Line%20%E2%80%94%20I%27d%20like%20some%20help%20with%20my%20recent%20job."
             target="_blank"
             rel="noreferrer"
           >
