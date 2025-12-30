@@ -1,3 +1,5 @@
+"use client";
+
 import React from "react";
 import {
   Award,
@@ -12,6 +14,8 @@ import {
 import { SectionHeading } from "../components/SectionHeading";
 
 export function WhyChooseUs() {
+  const [imageSrc, setImageSrc] = React.useState("/why-ag-roof-line.jpeg");
+
   return (
     <section className="bg-white py-14 lg:py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -111,9 +115,10 @@ export function WhyChooseUs() {
             <div className="rounded-3xl border border-slate-200 bg-slate-50 shadow-lg overflow-hidden">
               <div className="aspect-[4/5] relative">
                 <img
-                  src="/why-apex-roofing.png"
+                  src={imageSrc}
                   alt="AG Roof Line team and vehicles"
                   className="absolute inset-0 h-full w-full object-cover"
+                  onError={() => setImageSrc("/why-apex-roofing.png")}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/35 via-slate-900/10 to-transparent" />
               </div>
